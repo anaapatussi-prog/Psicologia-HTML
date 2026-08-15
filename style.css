@@ -1,0 +1,686 @@
+:root {
+    --navy: #2F465F;
+    --blue: #567C8D;
+    --sky: #C8D9E6;
+    --light-blue: #DCE8EF;
+
+    --beige: #F5EEEB;
+    --white: #FFFDFB;
+
+    --pink: #E8C9D3;
+    --lilac: #D8D9ED;
+
+    --peach: #F3C6A5;
+    --orange: #E9A77D;
+
+    --text: #405568;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--text);
+    background-color: var(--beige);
+    line-height: 1.7;
+}
+
+h1,
+h2,
+h3 {
+    color: var(--navy);
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+header {
+    background-color: var(--white);
+
+    padding: 20px 7%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    box-shadow: 0 3px 15px rgba(47, 70, 95, 0.08);
+}
+
+header h1 {
+    color: var(--blue);
+
+    font-size: 1.4rem;
+    font-weight: 600;
+
+    letter-spacing: 0.5px;
+}
+
+
+nav ul {
+    display: flex;
+
+    align-items: center;
+
+    gap: 28px;
+
+    list-style: none;
+}
+
+nav a {
+    color: var(--navy);
+
+    font-size: 0.95rem;
+    font-weight: 500;
+
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--orange);
+}
+
+
+
+section {
+    position: relative;
+
+    padding: 110px 10%;
+}
+
+main {
+    overflow: hidden;
+}
+
+
+
+#inicio {
+    min-height: 75vh;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    background-color: var(--sky);
+
+    padding: 120px 10% 180px;
+
+    position: relative;
+
+    overflow: hidden;
+}
+
+
+
+#inicio::before {
+    content: "";
+
+    position: absolute;
+
+    top: -100px;
+    left: -5%;
+
+    width: 110%;
+    height: 180px;
+
+    background-color: var(--white);
+
+    border-radius: 0 0 50% 50% / 0 0 100% 100%;
+}
+
+
+
+
+#inicio::after {
+    content: "";
+
+    position: absolute;
+
+    bottom: -100px;
+    left: -5%;
+
+    width: 110%;
+    height: 200px;
+
+    background-color: var(--white);
+
+    border-radius: 50% 50% 0 0 / 100% 100% 0 0;
+}
+
+
+
+#inicio h2 {
+    position: relative;
+    z-index: 2;
+
+    color: var(--navy);
+
+    font-size: clamp(2.7rem, 6vw, 4.5rem);
+
+    margin-bottom: 20px;
+}
+
+
+
+
+#inicio h2::after {
+    content: "✦";
+
+    position: absolute;
+
+    right: -40px;
+    top: -15px;
+
+    color: var(--orange);
+
+    font-size: 1.5rem;
+}
+
+
+
+#inicio p {
+    position: relative;
+    z-index: 2;
+
+    max-width: 650px;
+
+    font-size: 1.15rem;
+
+    margin-bottom: 35px;
+}
+
+
+#inicio a {
+    position: relative;
+    z-index: 2;
+
+    display: inline-block;
+
+    background-color: var(--navy);
+
+    color: var(--white);
+
+    padding: 14px 32px;
+
+    border-radius: 40px;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+#inicio a:hover {
+    background-color: var(--blue);
+
+    transform: translateY(-4px);
+
+    box-shadow: 0 10px 25px rgba(47, 70, 95, 0.2);
+}
+
+
+
+
+#sobre {
+    background-color: var(--white);
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 55px;
+
+    align-items: center;
+
+    padding-top: 120px;
+}
+
+
+
+
+#sobre::before {
+    content: "";
+
+    position: absolute;
+
+    top: -60px;
+    left: 0;
+
+    width: 100%;
+    height: 100px;
+
+    background-color: var(--white);
+
+    border-radius: 50% 50% 0 0 / 100% 100% 0 0;
+}
+
+
+
+
+#sobre h2 {
+    grid-column: 1 / -1;
+
+    text-align: center;
+
+    font-size: 2.8rem;
+
+    margin-bottom: 10px;
+}
+
+
+
+
+#sobre img {
+    width: 100%;
+    max-width: 400px;
+
+    justify-self: center;
+
+    border-radius: 45% 45% 25% 25%;
+
+    box-shadow:
+        15px 15px 0 var(--sky),
+        -10px -10px 0 var(--pink);
+}
+
+
+
+
+#sobre p {
+    font-size: 1.05rem;
+}
+
+#sobre strong {
+    color: var(--blue);
+}
+
+
+
+
+#atuacao {
+    background-color: var(--sky);
+
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 30px;
+
+    text-align: center;
+
+    padding-top: 120px;
+}
+
+
+
+
+#atuacao::before {
+    content: "";
+
+    position: absolute;
+
+    top: -60px;
+    left: 0;
+
+    width: 100%;
+    height: 100px;
+
+    background-color: var(--sky);
+
+    border-radius: 50% 50% 0 0 / 100% 100% 0 0;
+}
+
+
+
+
+#atuacao h2 {
+    grid-column: 1 / -1;
+
+    font-size: 2.8rem;
+
+    margin-bottom: 30px;
+}
+
+
+
+
+article {
+    background-color: var(--white);
+
+    padding: 35px;
+
+    text-align: left;
+
+    position: relative;
+
+    border-radius: 35px 15px 35px 15px;
+
+    border: 3px solid transparent;
+
+    transition: 0.3s;
+}
+
+
+
+article:nth-of-type(1) {
+    border-color: var(--pink);
+}
+
+article:nth-of-type(2) {
+    border-color: var(--lilac);
+}
+
+article:nth-of-type(3) {
+    border-color: var(--sky);
+}
+
+article:nth-of-type(4) {
+    border-color: var(--peach);
+}
+
+
+
+article::before {
+    content: "✦";
+
+    position: absolute;
+
+    right: 22px;
+    top: 15px;
+
+    font-size: 1.4rem;
+
+    color: var(--orange);
+}
+
+
+
+
+article:hover {
+    transform: translateY(-8px) rotate(-1deg);
+
+    box-shadow: 0 15px 30px rgba(47, 70, 95, 0.12);
+}
+
+
+
+article h3 {
+    font-size: 1.3rem;
+
+    margin-bottom: 12px;
+}
+
+
+
+
+article p {
+    color: #617484;
+}
+
+
+#contato {
+    background-color: #F8DCC8;
+
+    text-align: center;
+
+    padding: 140px 10%;
+
+    position: relative;
+
+    overflow: hidden;
+}
+
+
+
+
+#contato::before {
+    content: "";
+
+    position: absolute;
+
+    top: -70px;
+    left: -5%;
+
+    width: 110%;
+    height: 130px;
+
+    background-color: var(--sky);
+
+    border-radius: 0 0 50% 50%;
+}
+
+
+
+
+#contato::after {
+    content: "";
+
+    position: absolute;
+
+    width: 160px;
+    height: 160px;
+
+    background-color: var(--orange);
+
+    opacity: 0.25;
+
+    border-radius: 50%;
+
+    right: -50px;
+    bottom: -50px;
+}
+
+
+
+
+#contato h2 {
+    position: relative;
+    z-index: 2;
+
+    color: var(--navy);
+
+    font-size: 2.8rem;
+
+    margin-bottom: 15px;
+}
+
+
+
+#contato p {
+    position: relative;
+    z-index: 2;
+
+    margin-bottom: 30px;
+
+    font-size: 1.1rem;
+}
+
+
+
+
+#contato a {
+    position: relative;
+    z-index: 2;
+
+    display: inline-block;
+
+    background-color: var(--navy);
+
+    color: var(--white);
+
+    padding: 15px 35px;
+
+    border-radius: 40px;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+#contato a:hover {
+    background-color: var(--blue);
+
+    transform: translateY(-4px);
+
+    box-shadow: 0 8px 20px rgba(47, 70, 95, 0.2);
+}
+
+
+
+
+footer {
+    background-color: var(--navy);
+
+    color: var(--white);
+
+    text-align: center;
+
+    padding: 25px;
+
+    font-size: 0.9rem;
+}
+
+
+
+
+@media (max-width: 800px) {
+
+
+
+    header {
+        flex-direction: column;
+
+        gap: 15px;
+
+        padding: 20px 5%;
+    }
+
+
+
+    nav ul {
+        gap: 15px;
+
+        flex-wrap: wrap;
+
+        justify-content: center;
+    }
+
+
+    nav a {
+        font-size: 0.85rem;
+    }
+
+
+
+
+    #inicio {
+        min-height: 70vh;
+
+        padding: 120px 7% 160px;
+    }
+
+
+    #inicio h2 {
+        font-size: 2.8rem;
+    }
+
+
+    #inicio h2::after {
+        right: -25px;
+    }
+
+
+
+    #sobre {
+        grid-template-columns: 1fr;
+
+        text-align: center;
+
+        padding-left: 7%;
+        padding-right: 7%;
+    }
+
+
+    #sobre img {
+        margin: 20px auto;
+    }
+
+
+
+
+    #atuacao {
+        grid-template-columns: 1fr;
+
+        padding-left: 7%;
+        padding-right: 7%;
+    }
+
+
+
+
+    #contato {
+        padding-left: 7%;
+        padding-right: 7%;
+    }
+}
+
+
+
+
+@media (max-width: 500px) {
+
+    header h1 {
+        font-size: 1.2rem;
+
+        text-align: center;
+    }
+
+
+    nav ul {
+        gap: 10px;
+    }
+
+
+    nav a {
+        font-size: 0.8rem;
+    }
+
+
+    #inicio h2 {
+        font-size: 2.3rem;
+    }
+
+
+    #inicio p {
+        font-size: 1rem;
+    }
+
+
+    #sobre h2,
+    #atuacao h2,
+    #contato h2 {
+        font-size: 2.2rem;
+    }
+
+
+    article {
+        padding: 28px;
+    }
+}
